@@ -1,19 +1,22 @@
 <h1 align="center">Hi 👋, I'm Morteza</h1>
-<h3 align="center">Frontend & Python Developer | AI Enthusiast</h3>
+
+<h3 align="center">
+Frontend Developer | Python Developer | AI Enthusiast
+</h3>
 
 <p align="center">
-Building modern web applications with Vue.js and exploring AI technologies.
+I build modern web applications and explore AI technologies 🚀
 </p>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 💻 Frontend Developer with a focus on **Vue.js**
-- 🐍 Python developer interested in AI and automation
-- 🌱 Currently learning **LLMs**, **AI Agents**, and advanced Python
-- 🎯 Goal: Pursue a PhD in Artificial Intelligence
-- ⚡ Always learning new technologies
+- 💻 Frontend Developer focused on **Vue.js**
+- 🐍 Python developer interested in **AI & Automation**
+- 🌱 Learning **LLMs, AI Agents, and modern web technologies**
+- ⚡ Love building clean and useful projects
+- 🎯 Always improving my skills
 
 ---
 
@@ -27,7 +30,17 @@ Building modern web applications with Vue.js and exploring AI technologies.
 
 ---
 
-## 📈 GitHub Stats
+## 📚 Currently Learning
+
+- 🤖 Artificial Intelligence
+- 🧠 Large Language Models (LLMs)
+- ⚙️ AI Agents
+- 💚 Advanced Vue.js
+- 🐍 Advanced Python
+
+---
+
+## 📊 GitHub Stats
 
 <p align="center">
 
@@ -49,16 +62,16 @@ Building modern web applications with Vue.js and exploring AI technologies.
 
 ---
 
-## 🎯 Current Focus
+## 🚀 Projects
 
-- 🤖 AI Agents
-- 🐍 Python
-- 💚 Vue.js
-- ⚡ Building modern web applications
+🔹 Web Applications  
+🔹 Vue.js Projects  
+🔹 Python Tools  
+🔹 AI Experiments  
 
 ---
 
-## 📫 Connect with Me
+## 📫 Connect
 
 <p align="left">
 
@@ -71,5 +84,5 @@ Building modern web applications with Vue.js and exploring AI technologies.
 ---
 
 <p align="center">
-⭐ Thanks for visiting my profile!
+⭐ Keep learning. Keep building.
 </p>
