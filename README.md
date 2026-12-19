@@ -62,12 +62,11 @@ I build modern web applications and explore AI technologies 🚀
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-🔹 Web Applications  
-🔹 Vue.js Projects  
-🔹 Python Tools  
-🔹 AI Experiments  
+- **[YT Downloader](https://github.com/mrbarca22/yt_downloader)** — Desktop video & playlist downloader powered by yt-dlp, with queue management, scheduling, format control, subtitles, and 17 themes. Windows executable available in Releases.
+- **ShowPulse** — Private project in active development.
+-  **BlackSwan Bot** — Private Telegram automation platform for live football coverage and sports news.  
 
 ---
 
